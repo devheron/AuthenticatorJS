@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql": "^2.18.1"
+  },
+  "name": "authenticacao_nodejs",
+  "version": "1.0.0",
+  "description": "authenticacao_nodejs",
+  "main": "server.js",
+  "directories": {
+    "doc": "doc"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "node dev",
+    "start": "node server.js",
+    "dev": "node run dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devheron/AuthenticatorJS.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/devheron/AuthenticatorJS/issues"
+  },
+  "homepage": "https://github.com/devheron/AuthenticatorJS#readme"
+}
