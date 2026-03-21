@@ -5,3 +5,10 @@
 .env.*
 .env.local.*
 .env.*
+
+## remove env files
+
+*.env
+*.env.example
+*.env.local
+*.env.staging
